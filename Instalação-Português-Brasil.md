@@ -28,6 +28,9 @@
 Baixe uma versão [aqui](https://github.com/arantesxyz/InventoryMenuLib/releases).
 Depois que você tiver a jar, coloque-a como dependência no seu projeto.
 
+
+Você pode compilar ele dentro do seu plugin ou colocar o arquivo Jar direto na sua pasta plugins.
+
 ## Usage
 
 Primeiramente, você precisa registrar os eventos. Faça:
