@@ -98,7 +98,7 @@ PaginatedGUI gui = new PaginatedGUIBuilder(
 gui.show(player);
 ```
 
-### Single menu
+### Menu único
 
 ```java
 // Cria um menu passando o Titulo e o tamanho (3 * 9 -> 3 inventário de linhas)
