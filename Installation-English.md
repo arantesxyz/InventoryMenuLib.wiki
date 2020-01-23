@@ -26,6 +26,8 @@
 Download a jar release [here](https://github.com/arantesxyz/InventoryMenuLib/releases).
 After you have the jar just put as a dependency in your project.
 
+
+You can compiled it together with your plugin or put the jar file inside your plugins folder.
 ## Usage
 
 First, you have to register the listener like so:
