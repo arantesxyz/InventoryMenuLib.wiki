@@ -105,14 +105,14 @@ gui.show(player);
 
 ```java
 // Cria um menu passando o Titulo e o tamanho (3 * 9 -> 3 inventário de linhas)
-final InventoryGUI gui = new InventoryGUI("Inventory Title", 3 * 9);
+final InventoryGUI gui = new InventoryGUI("Meu inventário", 3 * 9);
 
 // Cria um botão
 final ItemButton btn = new ItemButton(previousPageItem);
 
 // Adiciona uma ação para um tipo específico de clique
 btn.addAction(ClickType.RIGHT, (InventoryClickEvent e) -> {
-        e.getWhoClicked().sendMessage("You RIGHT clicked the item!");
+        e.getWhoClicked().sendMessage("Você clicou com o botão direto to mouse!");
 });
 
 // Define a ação padrão
@@ -121,7 +121,7 @@ btn.addAction(ClickType.RIGHT, (InventoryClickEvent e) -> {
 // Nesse exemplo, a gente registrou acima uma ação do tipo Clique direito, então se
 // o usuário clicar de uma forma sem ser o clique direito a ação padrão será executada.
 btn.setDefaultAction((InventoryClickEvent e) -> {
-        e.getWhoClicked().sendMessage("You CLICKED the item.");
+        e.getWhoClicked().sendMessage("Você clicou sem ser com o botão direito do mouse!");
 });
 
 // Coloc o botão no 5ª slot do inventário
