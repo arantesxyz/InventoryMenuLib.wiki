@@ -4,6 +4,9 @@
 
 ### Maven
 
+# **ATUALMENTE INDISPONÍVEL!**
+Favor usar a jar no release ou faça faça download do repositório e instale-o no seu maven local.
+
 ```xml
 <!-- Adiciona o repositório da Arantes para a build -->
 <repositories>
