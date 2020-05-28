@@ -2,6 +2,9 @@
 
 ### Maven
 
+# **CURRENTLY UNAVAILABLE**
+Please use the release jar or clone the repository and install it at your local maven repository.
+
 ```xml
 <!-- This adds the Arantes Maven repository to the build -->
 <repositories>
