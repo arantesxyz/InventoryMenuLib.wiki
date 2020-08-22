@@ -110,7 +110,7 @@ final InventoryGUI gui = new InventoryGUI("Inventory Title", 3 * 9);
 // Create a button
 final ItemButton btn = new ItemButton(previousPageItem);
 
-// Add action for an specific Click Type
+// Add action for a specific Click Type
 btn.addAction(ClickType.RIGHT, (InventoryClickEvent e) -> {
         e.getWhoClicked().sendMessage("You RIGHT clicked the item!");
 });
